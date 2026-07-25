@@ -30,7 +30,7 @@ That avoids embedding a web UI in the app while staying inside the supported OAu
 
 Create an EVE application and configure:
 
-- callback URL: `http://127.0.0.1:8080/callback` (the port can be whatever you want, as long as it doesn't work)
+- callback URL: `http://localhost:8080/callback` (the port can be whatever you want, as long as it doesn't work)
 - scopes:
   - `esi-mail.read_mail.v1`
   - `esi-mail.organize_mail.v1`
